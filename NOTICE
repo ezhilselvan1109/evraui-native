@@ -1,0 +1,13 @@
+EvraUI Native
+Copyright 2027 EvraUI contributors
+
+This project is a derivative work based on HeroUI Native (https://github.com/heroui-inc/heroui-native).
+
+Original work:
+Copyright 2025 NextUI Inc.
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Modifications:
+- Rebranded package name, provider directories, exported provider/config/theme symbols,
+  Expo example app identifiers, documentation, and repository references from HeroUI Native to EvraUI Native.
+- Updated repository target references to github.com/ezhilselvan1109/evraui-native (main branch).

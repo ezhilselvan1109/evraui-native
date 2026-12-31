@@ -85,6 +85,10 @@ For detailed guidelines, see [CONTRIBUTING.md](https://github.com/ezhilselvan110
 
 Please adhere to this project's [CODE_OF_CONDUCT](https://github.com/ezhilselvan1109/evraui-native/blob/main/CODE_OF_CONDUCT.md).
 
+## Attribution
+
+EvraUI Native is based on [HeroUI Native](https://github.com/heroui-inc/heroui-native) (Copyright 2025 NextUI Inc.). See [NOTICE](./NOTICE) for details.
+
 ## License
 
 [Apache License 2.0](./LICENSE)
