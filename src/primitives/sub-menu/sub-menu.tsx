@@ -2,7 +2,7 @@ import { forwardRef, useId } from 'react';
 import { Pressable, View, type GestureResponderEvent } from 'react-native';
 import { useControllableState } from '../../helpers/internal/hooks';
 import { createContext } from '../../helpers/internal/utils';
-import * as Slot from '../../primitives/slot';
+import * as Slot from '../slot';
 import type {
   ContentProps,
   ContentRef,

@@ -1,4 +1,4 @@
-export * from './/animation';
+export * from './animation';
 export * from './children-to-string';
 export * from './combine-styles';
 export * from './create-context';
