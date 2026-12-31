@@ -5,7 +5,7 @@ Displays a compact element in a capsule shape.
 ## Import
 
 ```tsx
-import { Chip } from 'heroui-native';
+import { Chip } from 'evraui-native';
 ```
 
 ## Anatomy
@@ -103,7 +103,7 @@ Disable all animations including children by using the `"disable-all"` value for
 ## Example
 
 ```tsx
-import { Chip } from 'heroui-native';
+import { Chip } from 'evraui-native';
 import { View, Text } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 
@@ -144,7 +144,7 @@ export default function ChipExample() {
 }
 ```
 
-You can find more examples in the [GitHub repository](<https://github.com/heroui-inc/heroui-native/blob/main/example/src/app/(home)/components/chip.tsx>).
+You can find more examples in the [GitHub repository](<https://github.com/ezhilselvan1109/evraui-native/blob/main/example/src/app/(home)/components/chip.tsx>).
 
 ## API Reference
 
@@ -186,7 +186,7 @@ Absolute-fill container rendered behind the chip surface. With no children, the 
 Hook to access the Chip context values. Returns the chip's size, variant, and color.
 
 ```tsx
-import { useChip } from 'heroui-native';
+import { useChip } from 'evraui-native';
 
 const { size, variant, color } = useChip();
 ```

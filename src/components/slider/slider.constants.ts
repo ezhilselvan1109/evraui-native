@@ -2,12 +2,12 @@
  * Display names for Slider components
  */
 export const DISPLAY_NAME = {
-  ROOT: 'HeroUI.Slider.Root',
-  OUTPUT: 'HeroUI.Slider.Output',
-  TRACK: 'HeroUI.Slider.Track',
-  TRACK_BACKGROUND: 'HeroUI.Slider.TrackBackground',
-  FILL: 'HeroUI.Slider.Fill',
-  THUMB: 'HeroUI.Slider.Thumb',
+  ROOT: 'EvraUI.Slider.Root',
+  OUTPUT: 'EvraUI.Slider.Output',
+  TRACK: 'EvraUI.Slider.Track',
+  TRACK_BACKGROUND: 'EvraUI.Slider.TrackBackground',
+  FILL: 'EvraUI.Slider.Fill',
+  THUMB: 'EvraUI.Slider.Thumb',
 };
 
 /**

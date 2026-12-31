@@ -52,7 +52,7 @@ CloseButtonRoot.displayName = DISPLAY_NAME.CLOSE_BUTTON_ROOT;
  * Screen readers announce it as "Close"; pass `aria-label` to change that.
  * The close icon can be customized via the iconProps prop, or you can provide custom children.
  *
- * @see Full documentation: https://heroui.com/docs/native/components/close-button
+ * @see Full documentation: https://evraui.com/docs/native/components/close-button
  */
 const CloseButton = CloseButtonRoot;
 

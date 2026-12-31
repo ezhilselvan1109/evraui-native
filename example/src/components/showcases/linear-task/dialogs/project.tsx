@@ -9,7 +9,7 @@ import {
   Radio,
   RadioGroup,
   useDialog,
-} from 'heroui-native';
+} from 'evraui-native';
 import { useMemo, useState, type FC } from 'react';
 import { Platform, useWindowDimensions, View } from 'react-native';
 import { ScrollView } from 'react-native-gesture-handler';
@@ -76,7 +76,7 @@ const ProjectRadioItem: FC<ProjectRadioItemProps> = ({ item, value }) => {
 };
 
 export const Project: FC = () => {
-  const [value, setValue] = useState('hero-ui-native');
+  const [value, setValue] = useState('evra-ui-native');
   const [searchQuery, setSearchQuery] = useState('');
 
   const { height } = useWindowDimensions();
@@ -100,8 +100,8 @@ export const Project: FC = () => {
         ),
       },
       {
-        value: 'hero-ui-native',
-        label: 'HeroUI Native',
+        value: 'evra-ui-native',
+        label: 'EvraUI Native',
         indicator: (
           <StyledMaterialCommunityIcons
             name="arrow-right-drop-circle"
@@ -111,8 +111,8 @@ export const Project: FC = () => {
         ),
       },
       {
-        value: 'hero-ui-web',
-        label: 'HeroUI Web',
+        value: 'evra-ui-web',
+        label: 'EvraUI Web',
         indicator: (
           <StyledMaterialCommunityIcons
             name="web"
@@ -122,8 +122,8 @@ export const Project: FC = () => {
         ),
       },
       {
-        value: 'hero-ui-chat',
-        label: 'HeroUI Chat',
+        value: 'evra-ui-chat',
+        label: 'EvraUI Chat',
         indicator: (
           <StyledMaterialCommunityIcons
             name="adjust"

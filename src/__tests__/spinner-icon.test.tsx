@@ -1,7 +1,7 @@
 /**
  * Each `SpinnerIcon` must reference its own gradients: on web, SVG ids are
  * global to the document
- * (https://github.com/heroui-inc/heroui-native/issues/540).
+ * (https://github.com/ezhilselvan1109/evraui-native/issues/540).
  */
 import { Children, isValidElement, type ReactElement } from 'react';
 import { SpinnerIcon } from '../components/spinner/spinner-icon';
@@ -25,7 +25,7 @@ jest.mock('react-native-svg', () => ({
 }));
 
 jest.mock('../components/spinner/spinner.constants', () => ({
-  DISPLAY_NAME: { ICON: 'HeroUINative.Spinner.Icon' },
+  DISPLAY_NAME: { ICON: 'EvraUINative.Spinner.Icon' },
 }));
 
 type AnyElement = ReactElement<Record<string, unknown>>;

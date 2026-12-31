@@ -5,7 +5,7 @@ Displays important messages and notifications to users with status indicators.
 ## Import
 
 ```tsx
-import { Alert } from 'heroui-native';
+import { Alert } from 'evraui-native';
 ```
 
 ## Anatomy
@@ -142,7 +142,7 @@ Apply custom styles using the `className` prop on the root and compound parts.
 ## Example
 
 ```tsx
-import { Alert, Button, CloseButton } from 'heroui-native';
+import { Alert, Button, CloseButton } from 'evraui-native';
 import { View } from 'react-native';
 
 export default function AlertExample() {
@@ -188,7 +188,7 @@ export default function AlertExample() {
 }
 ```
 
-You can find more examples in the [GitHub repository](<https://github.com/heroui-inc/heroui-native/blob/main/example/src/app/(home)/components/alert.tsx>).
+You can find more examples in the [GitHub repository](<https://github.com/ezhilselvan1109/evraui-native/blob/main/example/src/app/(home)/components/alert.tsx>).
 
 ## API Reference
 
@@ -250,7 +250,7 @@ You can find more examples in the [GitHub repository](<https://github.com/heroui
 Hook to access the alert root context. Must be used within an `Alert` component.
 
 ```tsx
-import { useAlert } from 'heroui-native';
+import { useAlert } from 'evraui-native';
 
 const { status, nativeID } = useAlert();
 ```

@@ -58,10 +58,10 @@ jobs:
   # notified and which one failed. Adding a consumer means appending to the matrix.
   #
   # Every target receives the same event, so a new consumer only has to handle:
-  #   event_type:                     heroui-native-released
+  #   event_type:                     evraui-native-released
   #   client_payload.version          published npm version, e.g. 1.0.8
   #   client_payload.tag              git tag, e.g. v1.0.8
-  #   client_payload.source_repo      heroui-inc/heroui-native
+  #   client_payload.source_repo      ezhilselvan1109/evraui-native
   #   client_payload.run_url          link back to this release run
   dispatch-downstream:
     name: 'Dispatch to ${{ matrix.target.repo }}'
@@ -84,9 +84,9 @@ jobs:
         target:
           - repo: heroui-inc/heroui-native-example
             description: Expo example app
-          - repo: heroui-inc/create-heroui-native-app
+          - repo: ezhilselvan1109/create-evraui-native-app
             description: Scaffolding CLI templates
-          # - repo: heroui-inc/<next-consumer>
+          # - repo: ezhilselvan1109/<next-consumer>
           #   description: <what it is>
           #   token_secret: CUSTOM_TOKEN  # optional, defaults to DOWNSTREAM_SYNC_TOKEN
           #
@@ -110,7 +110,7 @@ jobs:
           set +e
 
           warn_manual_fallback() {
-            echo "::warning::${1} Trigger the sync by hand: gh workflow run sync-heroui-native.yml --repo ${TARGET_REPO} -f version=${TAG#v}"
+            echo "::warning::${1} Trigger the sync by hand: gh workflow run sync-evraui-native.yml --repo ${TARGET_REPO} -f version=${TAG#v}"
           }
 
           if [ -z "${GH_TOKEN:-}" ]; then
@@ -118,11 +118,11 @@ jobs:
             exit 0
           fi
 
-          echo "Dispatching heroui-native-released (${TAG}) to ${TARGET_REPO}"
+          echo "Dispatching evraui-native-released (${TAG}) to ${TARGET_REPO}"
 
           for attempt in 1 2 3; do
             if gh api "repos/${TARGET_REPO}/dispatches" \
-              -f event_type=heroui-native-released \
+              -f event_type=evraui-native-released \
               -f "client_payload[version]=${TAG#v}" \
               -f "client_payload[tag]=${TAG}" \
               -f "client_payload[source_repo]=${GITHUB_REPOSITORY}" \

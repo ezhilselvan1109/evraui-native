@@ -2,10 +2,10 @@
  * Display names for Toast components
  */
 export const DISPLAY_NAME = {
-  TOAST_ROOT: 'HeroUINative.Toast.Root',
-  TOAST_BACKGROUND: 'HeroUINative.Toast.Background',
-  TOAST_TITLE: 'HeroUINative.Toast.Title',
-  TOAST_DESCRIPTION: 'HeroUINative.Toast.Description',
-  TOAST_ACTION: 'HeroUINative.Toast.Action',
-  TOAST_CLOSE: 'HeroUINative.Toast.Close',
+  TOAST_ROOT: 'EvraUINative.Toast.Root',
+  TOAST_BACKGROUND: 'EvraUINative.Toast.Background',
+  TOAST_TITLE: 'EvraUINative.Toast.Title',
+  TOAST_DESCRIPTION: 'EvraUINative.Toast.Description',
+  TOAST_ACTION: 'EvraUINative.Toast.Action',
+  TOAST_CLOSE: 'EvraUINative.Toast.Close',
 } as const;

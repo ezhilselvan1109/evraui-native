@@ -355,7 +355,7 @@ BottomSheetDescription.displayName = DISPLAY_NAME.DESCRIPTION;
  * @component BottomSheet.Description - Sheet description, linked for
  * accessibility.
  *
- * @see Full documentation: https://heroui.com/docs/native/components/bottom-sheet
+ * @see Full documentation: https://evraui.com/docs/native/components/bottom-sheet
  */
 const BottomSheet = Object.assign(BottomSheetRoot, {
   /** Dialog container that pads the sheet and holds its parts */

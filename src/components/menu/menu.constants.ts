@@ -2,19 +2,19 @@
  * Display names for the Menu components
  */
 export const DISPLAY_NAME = {
-  ROOT: 'HeroUINative.Menu.Root',
-  TRIGGER: 'HeroUINative.Menu.Trigger',
-  PORTAL: 'HeroUINative.Menu.Portal',
-  OVERLAY: 'HeroUINative.Menu.Overlay',
-  CONTENT: 'HeroUINative.Menu.Content',
-  CONTENT_BACKGROUND: 'HeroUINative.Menu.ContentBackground',
-  CLOSE: 'HeroUINative.Menu.Close',
-  LABEL: 'HeroUINative.Menu.Label',
-  GROUP: 'HeroUINative.Menu.Group',
-  ITEM: 'HeroUINative.Menu.Item',
-  ITEM_TITLE: 'HeroUINative.Menu.ItemTitle',
-  ITEM_DESCRIPTION: 'HeroUINative.Menu.ItemDescription',
-  ITEM_INDICATOR: 'HeroUINative.Menu.ItemIndicator',
+  ROOT: 'EvraUINative.Menu.Root',
+  TRIGGER: 'EvraUINative.Menu.Trigger',
+  PORTAL: 'EvraUINative.Menu.Portal',
+  OVERLAY: 'EvraUINative.Menu.Overlay',
+  CONTENT: 'EvraUINative.Menu.Content',
+  CONTENT_BACKGROUND: 'EvraUINative.Menu.ContentBackground',
+  CLOSE: 'EvraUINative.Menu.Close',
+  LABEL: 'EvraUINative.Menu.Label',
+  GROUP: 'EvraUINative.Menu.Group',
+  ITEM: 'EvraUINative.Menu.Item',
+  ITEM_TITLE: 'EvraUINative.Menu.ItemTitle',
+  ITEM_DESCRIPTION: 'EvraUINative.Menu.ItemDescription',
+  ITEM_INDICATOR: 'EvraUINative.Menu.ItemIndicator',
 };
 
 /**

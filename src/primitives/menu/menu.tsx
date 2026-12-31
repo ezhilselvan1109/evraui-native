@@ -781,17 +781,17 @@ const Label = forwardRef<LabelRef, LabelProps>(({ asChild, ...props }, ref) => {
 
 // --------------------------------------------------
 
-Root.displayName = 'HeroUINative.Menu.Root';
-Trigger.displayName = 'HeroUINative.Menu.Trigger';
-Overlay.displayName = 'HeroUINative.Menu.Overlay';
-Content.displayName = 'HeroUINative.Menu.Content';
-Close.displayName = 'HeroUINative.Menu.Close';
-Group.displayName = 'HeroUINative.Menu.Group';
-Item.displayName = 'HeroUINative.Menu.Item';
-ItemTitle.displayName = 'HeroUINative.Menu.ItemTitle';
-ItemDescription.displayName = 'HeroUINative.Menu.ItemDescription';
-ItemIndicator.displayName = 'HeroUINative.Menu.ItemIndicator';
-Label.displayName = 'HeroUINative.Menu.Label';
+Root.displayName = 'EvraUINative.Menu.Root';
+Trigger.displayName = 'EvraUINative.Menu.Trigger';
+Overlay.displayName = 'EvraUINative.Menu.Overlay';
+Content.displayName = 'EvraUINative.Menu.Content';
+Close.displayName = 'EvraUINative.Menu.Close';
+Group.displayName = 'EvraUINative.Menu.Group';
+Item.displayName = 'EvraUINative.Menu.Item';
+ItemTitle.displayName = 'EvraUINative.Menu.ItemTitle';
+ItemDescription.displayName = 'EvraUINative.Menu.ItemDescription';
+ItemIndicator.displayName = 'EvraUINative.Menu.ItemIndicator';
+Label.displayName = 'EvraUINative.Menu.Label';
 
 export {
   Close,

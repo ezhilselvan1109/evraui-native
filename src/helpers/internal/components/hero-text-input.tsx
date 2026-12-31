@@ -13,7 +13,7 @@ export interface HeroTextInputProps extends RNTextInputProps {}
 
 /**
  * HeroTextInput component that automatically applies global text input
- * configuration from HeroUINativeProvider.
+ * configuration from EvraUINativeProvider.
  *
  * This component is distinct from React Native's TextInput component and
  * merges globally configured props (applied as defaults) with the props
@@ -29,16 +29,16 @@ export interface HeroTextInputProps extends RNTextInputProps {}
  * ```
  *
  * @example
- * Global configuration in HeroUINativeProvider:
+ * Global configuration in EvraUINativeProvider:
  * ```tsx
- * <HeroUINativeProvider config={{
+ * <EvraUINativeProvider config={{
  *   textInputProps: {
  *     allowFontScaling: false,
  *     maxFontSizeMultiplier: 1.5
  *   }
  * }}>
  *   <App />
- * </HeroUINativeProvider>
+ * </EvraUINativeProvider>
  * ```
  */
 export const HeroTextInput = React.forwardRef<TextInputRef, HeroTextInputProps>(

@@ -180,16 +180,16 @@ function updateExports() {
 
     // Add hardcoded provider export
     newExports['./provider'] = {
-      source: './src/providers/hero-ui-native/index.ts',
-      types: './lib/typescript/src/providers/hero-ui-native/index.d.ts',
-      default: './lib/module/providers/hero-ui-native/index.js',
+      source: './src/providers/evra-ui-native/index.ts',
+      types: './lib/typescript/src/providers/evra-ui-native/index.d.ts',
+      default: './lib/module/providers/evra-ui-native/index.js',
     };
 
     // Add hardcoded raw provider export
     newExports['./provider-raw'] = {
-      source: './src/providers/hero-ui-native-raw/index.ts',
-      types: './lib/typescript/src/providers/hero-ui-native-raw/index.d.ts',
-      default: './lib/module/providers/hero-ui-native-raw/index.js',
+      source: './src/providers/evra-ui-native-raw/index.ts',
+      types: './lib/typescript/src/providers/evra-ui-native-raw/index.d.ts',
+      default: './lib/module/providers/evra-ui-native-raw/index.js',
     };
 
     // Parse and add portal, contexts, hooks, utils exports from index.tsx

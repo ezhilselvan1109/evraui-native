@@ -7,7 +7,7 @@ import {
   cn,
   Separator,
   type BottomSheetRef,
-} from 'heroui-native';
+} from 'evraui-native';
 import { useRef } from 'react';
 import {
   ScrollView,

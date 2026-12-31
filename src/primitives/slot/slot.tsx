@@ -45,7 +45,7 @@ const Pressable = forwardRef<PressableRef, RNPressableProps>(
   }
 );
 
-Pressable.displayName = 'HeroUINative.Primitive.Slot.Pressable';
+Pressable.displayName = 'EvraUINative.Primitive.Slot.Pressable';
 
 // --------------------------------------------------
 
@@ -67,7 +67,7 @@ const View = forwardRef<ViewRef, RNViewProps>((props, forwardedRef) => {
   });
 });
 
-View.displayName = 'HeroUINative.Primitive.Slot.View';
+View.displayName = 'EvraUINative.Primitive.Slot.View';
 
 // --------------------------------------------------
 
@@ -89,7 +89,7 @@ const Text = forwardRef<TextRef, RNTextProps>((props, forwardedRef) => {
   });
 });
 
-Text.displayName = 'HeroUINative.Primitive.Slot.Text';
+Text.displayName = 'EvraUINative.Primitive.Slot.Text';
 
 // --------------------------------------------------
 
@@ -111,6 +111,6 @@ const Image = forwardRef<ImageRef, ImageSlotProps>((props, forwardedRef) => {
   });
 });
 
-Image.displayName = 'HeroUINative.Primitive.Slot.Image';
+Image.displayName = 'EvraUINative.Primitive.Slot.Image';
 
 export { Image, Pressable, Text, View };

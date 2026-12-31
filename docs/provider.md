@@ -1,14 +1,14 @@
-# HeroUINativeProvider
+# EvraUINativeProvider
 
-Configure HeroUI Native provider with text, text input, animation, toast, and layout direction settings
+Configure EvraUI Native provider with text, text input, animation, toast, and layout direction settings
 
 ## Overview
 
-The provider serves as the main entry point for HeroUI Native, wrapping your application with essential contexts and configurations:
+The provider serves as the main entry point for EvraUI Native, wrapping your application with essential contexts and configurations:
 
 - **Safe Area Insets**: Automatically handles safe area insets updates via `SafeAreaListener` and syncs them with Uniwind for use in Tailwind classes (e.g., `pb-safe-offset-3`)
-- **Text Configuration**: Global text component settings for consistency across all HeroUI components
-- **Text Input Configuration**: Global text input settings for consistency across all HeroUI input components
+- **Text Configuration**: Global text component settings for consistency across all EvraUI components
+- **Text Input Configuration**: Global text input settings for consistency across all EvraUI input components
 - **Animation Configuration**: Global animation control to disable all animations across the application
 - **Toast Configuration**: Global toast system configuration including insets, default props, and wrapper components
 - **Layout Direction**: Global right-to-left flag used by component logic that runs in JavaScript instead of styles
@@ -19,13 +19,13 @@ The provider serves as the main entry point for HeroUI Native, wrapping your app
 Wrap your application root with the provider:
 
 ```tsx
-import { HeroUINativeProvider } from 'heroui-native';
+import { EvraUINativeProvider } from 'evraui-native';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
 
 export default function App() {
   return (
     <GestureHandlerRootView style={{ flex: 1 }}>
-      <HeroUINativeProvider>{/* Your app content */}</HeroUINativeProvider>
+      <EvraUINativeProvider>{/* Your app content */}</EvraUINativeProvider>
     </GestureHandlerRootView>
   );
 }
@@ -37,13 +37,13 @@ The provider accepts a `config` prop with the following options:
 
 ### Text Component Configuration
 
-Global settings for all Text components within HeroUI Native. These props are carefully selected to include only those that make sense to configure globally across all Text components in the application:
+Global settings for all Text components within EvraUI Native. These props are carefully selected to include only those that make sense to configure globally across all Text components in the application:
 
 ```tsx
-import { HeroUINativeProvider } from 'heroui-native';
-import type { HeroUINativeConfig } from 'heroui-native';
+import { EvraUINativeProvider } from 'evraui-native';
+import type { EvraUINativeConfig } from 'evraui-native';
 
-const config: HeroUINativeConfig = {
+const config: EvraUINativeConfig = {
   textProps: {
     // Disable font scaling for accessibility
     allowFontScaling: false,
@@ -61,22 +61,22 @@ const config: HeroUINativeConfig = {
 
 export default function App() {
   return (
-    <HeroUINativeProvider config={config}>
+    <EvraUINativeProvider config={config}>
       {/* Your app content */}
-    </HeroUINativeProvider>
+    </EvraUINativeProvider>
   );
 }
 ```
 
 ### Text Input Component Configuration
 
-Global settings for all TextInput-based components within HeroUI Native (e.g. Input, TextArea, SearchField, InputGroup, InputOTP). These props are carefully selected to include only those that make sense to configure globally across all inputs in the application:
+Global settings for all TextInput-based components within EvraUI Native (e.g. Input, TextArea, SearchField, InputGroup, InputOTP). These props are carefully selected to include only those that make sense to configure globally across all inputs in the application:
 
 ```tsx
-import { HeroUINativeProvider } from 'heroui-native';
-import type { HeroUINativeConfig } from 'heroui-native';
+import { EvraUINativeProvider } from 'evraui-native';
+import type { EvraUINativeConfig } from 'evraui-native';
 
-const config: HeroUINativeConfig = {
+const config: EvraUINativeConfig = {
   textInputProps: {
     // Respect Text Size accessibility settings
     allowFontScaling: false,
@@ -88,9 +88,9 @@ const config: HeroUINativeConfig = {
 
 export default function App() {
   return (
-    <HeroUINativeProvider config={config}>
+    <EvraUINativeProvider config={config}>
       {/* Your app content */}
-    </HeroUINativeProvider>
+    </EvraUINativeProvider>
   );
 }
 ```
@@ -104,7 +104,7 @@ export default function App() {
 Global animation configuration for the entire application:
 
 ```tsx
-const config: HeroUINativeConfig = {
+const config: EvraUINativeConfig = {
   // Disable all animations across the application (cascades to all children)
   animation: 'disable-all',
 };
@@ -119,7 +119,7 @@ const config: HeroUINativeConfig = {
 Control developer-facing informational messages displayed in the console:
 
 ```tsx
-const config: HeroUINativeConfig = {
+const config: EvraUINativeConfig = {
   devInfo: {
     // Disable styling principles information message
     stylingPrinciples: false,
@@ -138,7 +138,7 @@ Configure the global toast system including insets, default props, and wrapper c
 **Option 1: Disable Toast Provider**
 
 ```tsx
-const config: HeroUINativeConfig = {
+const config: EvraUINativeConfig = {
   // Disable toast provider entirely
   toast: false,
   // or
@@ -155,7 +155,7 @@ const config: HeroUINativeConfig = {
 ```tsx
 import { KeyboardAvoidingView } from 'react-native';
 
-const config: HeroUINativeConfig = {
+const config: EvraUINativeConfig = {
   toast: {
     // Global toast configuration (used as defaults for all toasts)
     defaultProps: {
@@ -191,12 +191,12 @@ const config: HeroUINativeConfig = {
 
 ### Layout Direction Configuration
 
-Tell HeroUI Native components which layout direction they render in:
+Tell EvraUI Native components which layout direction they render in:
 
 ```tsx
 import { I18nManager } from 'react-native';
 
-const config: HeroUINativeConfig = {
+const config: EvraUINativeConfig = {
   isRTL: I18nManager.isRTL,
 };
 ```
@@ -229,12 +229,12 @@ To override the direction for a subtree, wrap it with `LayoutDirectionScope`, to
 Here's a comprehensive example showing all configuration options:
 
 ```tsx
-import { HeroUINativeProvider } from 'heroui-native';
-import type { HeroUINativeConfig } from 'heroui-native';
+import { EvraUINativeProvider } from 'evraui-native';
+import type { EvraUINativeConfig } from 'evraui-native';
 import { I18nManager } from 'react-native';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
 
-const config: HeroUINativeConfig = {
+const config: EvraUINativeConfig = {
   // Global text configuration
   textProps: {
     minimumFontScale: 0.5,
@@ -280,9 +280,9 @@ const config: HeroUINativeConfig = {
 export default function App() {
   return (
     <GestureHandlerRootView style={{ flex: 1 }}>
-      <HeroUINativeProvider config={config}>
+      <EvraUINativeProvider config={config}>
         <YourApp />
-      </HeroUINativeProvider>
+      </EvraUINativeProvider>
     </GestureHandlerRootView>
   );
 }
@@ -294,11 +294,11 @@ When using Expo Router, wrap your root layout:
 
 ```tsx
 // app/_layout.tsx
-import { HeroUINativeProvider } from 'heroui-native';
-import type { HeroUINativeConfig } from 'heroui-native';
+import { EvraUINativeProvider } from 'evraui-native';
+import type { EvraUINativeConfig } from 'evraui-native';
 import { Stack } from 'expo-router';
 
-const config: HeroUINativeConfig = {
+const config: EvraUINativeConfig = {
   textProps: {
     minimumFontScale: 0.5,
     maxFontSizeMultiplier: 1.5,
@@ -307,9 +307,9 @@ const config: HeroUINativeConfig = {
 
 export default function RootLayout() {
   return (
-    <HeroUINativeProvider config={config}>
+    <EvraUINativeProvider config={config}>
       <Stack />
-    </HeroUINativeProvider>
+    </EvraUINativeProvider>
   );
 }
 ```
@@ -318,10 +318,10 @@ export default function RootLayout() {
 
 ### Provider Hierarchy
 
-The `HeroUINativeProvider` internally composes multiple providers:
+The `EvraUINativeProvider` internally composes multiple providers:
 
 ```
-HeroUINativeProvider
+EvraUINativeProvider
 ├── SafeAreaListener (handles safe area insets updates)
 │   └── LayoutDirectionProvider (layout direction configuration)
 │       └── GlobalAnimationSettingsProvider (animation configuration)
@@ -342,11 +342,11 @@ The provider automatically wraps your application with [`SafeAreaListener`](http
 
 ## Raw Provider
 
-`HeroUINativeProviderRaw` is a lightweight variant of `HeroUINativeProvider` designed for bundle optimization. It excludes `ToastProvider` and `PortalHost`, giving you a bare minimum starting point where you only install and add what you actually need. Its `HeroUINativeConfigRaw` config accepts the same options as `HeroUINativeConfig` except `toast`, so `textProps`, `textInputProps`, `animation`, `devInfo`, and `isRTL` all behave identically.
+`EvraUINativeProviderRaw` is a lightweight variant of `EvraUINativeProvider` designed for bundle optimization. It excludes `ToastProvider` and `PortalHost`, giving you a bare minimum starting point where you only install and add what you actually need. Its `EvraUINativeConfigRaw` config accepts the same options as `EvraUINativeConfig` except `toast`, so `textProps`, `textInputProps`, `animation`, `devInfo`, and `isRTL` all behave identically.
 
 ### When to Use
 
-Use `HeroUINativeProviderRaw` when you want full control over which dependencies are included in your bundle. With the raw provider imported from `heroui-native/provider-raw`, the following dependencies are optional and only required if you use the corresponding components:
+Use `EvraUINativeProviderRaw` when you want full control over which dependencies are included in your bundle. With the raw provider imported from `evraui-native/provider-raw`, the following dependencies are optional and only required if you use the corresponding components:
 
 - **react-native-screens** -- required for overlay components (Popover, Dialog)
 - **@lodev09/react-native-true-sheet** -- required for BottomSheet and the `presentation="bottom-sheet"` mode of Popover, Select, and Menu
@@ -356,12 +356,12 @@ Use `HeroUINativeProviderRaw` when you want full control over which dependencies
 
 ```tsx
 import {
-  HeroUINativeProviderRaw,
-  type HeroUINativeConfigRaw,
-} from 'heroui-native/provider-raw';
+  EvraUINativeProviderRaw,
+  type EvraUINativeConfigRaw,
+} from 'evraui-native/provider-raw';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
 
-const config: HeroUINativeConfigRaw = {
+const config: EvraUINativeConfigRaw = {
   textProps: {
     maxFontSizeMultiplier: 1.5,
   },
@@ -370,9 +370,9 @@ const config: HeroUINativeConfigRaw = {
 export default function App() {
   return (
     <GestureHandlerRootView style={{ flex: 1 }}>
-      <HeroUINativeProviderRaw config={config}>
+      <EvraUINativeProviderRaw config={config}>
         {/* Your app content */}
-      </HeroUINativeProviderRaw>
+      </EvraUINativeProviderRaw>
     </GestureHandlerRootView>
   );
 }
@@ -383,19 +383,19 @@ export default function App() {
 If you need toast or portal functionality with the raw provider, add them yourself:
 
 ```tsx
-import { HeroUINativeProviderRaw } from 'heroui-native/provider-raw';
-import { PortalHost } from 'heroui-native/portal';
-import { ToastProvider } from 'heroui-native/toast';
+import { EvraUINativeProviderRaw } from 'evraui-native/provider-raw';
+import { PortalHost } from 'evraui-native/portal';
+import { ToastProvider } from 'evraui-native/toast';
 
 export default function App() {
   return (
     <GestureHandlerRootView style={{ flex: 1 }}>
-      <HeroUINativeProviderRaw>
+      <EvraUINativeProviderRaw>
         <ToastProvider>
           {/* Your app content */}
           <PortalHost />
         </ToastProvider>
-      </HeroUINativeProviderRaw>
+      </EvraUINativeProviderRaw>
     </GestureHandlerRootView>
   );
 }
@@ -404,7 +404,7 @@ export default function App() {
 ### Provider Hierarchy
 
 ```
-HeroUINativeProviderRaw
+EvraUINativeProviderRaw
 ├── SafeAreaListener (handles safe area insets updates)
 │   └── LayoutDirectionProvider (layout direction configuration)
 │       └── GlobalAnimationSettingsProvider (animation configuration)
@@ -417,24 +417,24 @@ HeroUINativeProviderRaw
 
 ### 1. Single Provider Instance
 
-Always use a single `HeroUINativeProvider` at the root of your app. Don't nest multiple providers:
+Always use a single `EvraUINativeProvider` at the root of your app. Don't nest multiple providers:
 
 ```tsx
 // ❌ Bad
-<HeroUINativeProvider>
+<EvraUINativeProvider>
   <SomeComponent>
-    <HeroUINativeProvider> {/* Don't do this */}
+    <EvraUINativeProvider> {/* Don't do this */}
       <AnotherComponent />
-    </HeroUINativeProvider>
+    </EvraUINativeProvider>
   </SomeComponent>
-</HeroUINativeProvider>
+</EvraUINativeProvider>
 
 // ✅ Good
-<HeroUINativeProvider>
+<EvraUINativeProvider>
   <SomeComponent>
     <AnotherComponent />
   </SomeComponent>
-</HeroUINativeProvider>
+</EvraUINativeProvider>
 ```
 
 ### 2. Configuration Object
@@ -445,7 +445,7 @@ Define your configuration outside the component to prevent recreating on each re
 // ❌ Bad
 function App() {
   return (
-    <HeroUINativeProvider
+    <EvraUINativeProvider
       config={{
         textProps: {
           /* inline config */
@@ -453,12 +453,12 @@ function App() {
       }}
     >
       {/* ... */}
-    </HeroUINativeProvider>
+    </EvraUINativeProvider>
   );
 }
 
 // ✅ Good
-const config: HeroUINativeConfig = {
+const config: EvraUINativeConfig = {
   textProps: {
     maxFontSizeMultiplier: 1.5,
   },
@@ -466,7 +466,7 @@ const config: HeroUINativeConfig = {
 
 function App() {
   return (
-    <HeroUINativeProvider config={config}>{/* ... */}</HeroUINativeProvider>
+    <EvraUINativeProvider config={config}>{/* ... */}</EvraUINativeProvider>
   );
 }
 ```
@@ -476,7 +476,7 @@ function App() {
 Consider accessibility when configuring text props:
 
 ```tsx
-const config: HeroUINativeConfig = {
+const config: EvraUINativeConfig = {
   textProps: {
     // Allow font scaling for accessibility
     allowFontScaling: true,
@@ -491,9 +491,9 @@ const config: HeroUINativeConfig = {
 The provider is fully typed. Import types for better IDE support:
 
 ```tsx
-import { HeroUINativeProvider, type HeroUINativeConfig } from 'heroui-native';
+import { EvraUINativeProvider, type EvraUINativeConfig } from 'evraui-native';
 
-const config: HeroUINativeConfig = {
+const config: EvraUINativeConfig = {
   // Full type safety and autocomplete
   textProps: {
     allowFontScaling: true,

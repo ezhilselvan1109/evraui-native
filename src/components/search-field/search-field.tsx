@@ -303,7 +303,7 @@ SearchFieldClearButton.displayName = DISPLAY_NAME.SEARCH_FIELD_CLEAR_BUTTON;
  * context on press. Registers itself so Input keeps trailing space while
  * this part is composed, including when it is visually hidden.
  *
- * @see Full documentation: https://heroui.com/docs/native/components/search-field
+ * @see Full documentation: https://evraui.com/docs/native/components/search-field
  */
 const CompoundSearchField = Object.assign(SearchFieldRoot, {
   /** Flex-row container for search icon, input, and clear button */

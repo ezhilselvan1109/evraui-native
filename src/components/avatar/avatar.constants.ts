@@ -4,10 +4,10 @@ import type { AvatarSize } from './avatar.types';
  * Display names for Avatar components
  */
 export const AVATAR_DISPLAY_NAME = {
-  ROOT: 'HeroUINative.Avatar',
-  IMAGE: 'HeroUINative.Avatar.Image',
-  FALLBACK: 'HeroUINative.Avatar.Fallback',
-  BACKGROUND: 'HeroUINative.Avatar.Background',
+  ROOT: 'EvraUINative.Avatar',
+  IMAGE: 'EvraUINative.Avatar.Image',
+  FALLBACK: 'EvraUINative.Avatar.Fallback',
+  BACKGROUND: 'EvraUINative.Avatar.Background',
 };
 
 /**

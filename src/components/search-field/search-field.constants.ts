@@ -2,9 +2,9 @@
  * Display names for SearchField components
  */
 export const DISPLAY_NAME = {
-  SEARCH_FIELD: 'HeroUINative.SearchField',
-  SEARCH_FIELD_GROUP: 'HeroUINative.SearchField.Group',
-  SEARCH_FIELD_SEARCH_ICON: 'HeroUINative.SearchField.SearchIcon',
-  SEARCH_FIELD_INPUT: 'HeroUINative.SearchField.Input',
-  SEARCH_FIELD_CLEAR_BUTTON: 'HeroUINative.SearchField.ClearButton',
+  SEARCH_FIELD: 'EvraUINative.SearchField',
+  SEARCH_FIELD_GROUP: 'EvraUINative.SearchField.Group',
+  SEARCH_FIELD_SEARCH_ICON: 'EvraUINative.SearchField.SearchIcon',
+  SEARCH_FIELD_INPUT: 'EvraUINative.SearchField.Input',
+  SEARCH_FIELD_CLEAR_BUTTON: 'EvraUINative.SearchField.ClearButton',
 } as const;

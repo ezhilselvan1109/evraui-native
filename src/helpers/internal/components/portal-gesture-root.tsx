@@ -24,7 +24,7 @@ const styles = StyleSheet.create({
  * enough on Android under 3.x. A nested root is a layout-only `View` on
  * RNGH 2 (nested roots are ignored for gesture routing).
  *
- * @see https://github.com/heroui-inc/heroui-native/issues/444
+ * @see https://github.com/ezhilselvan1109/evraui-native/issues/444
  */
 export function PortalGestureRoot({ children }: { children: ReactNode }) {
   return (

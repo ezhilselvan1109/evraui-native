@@ -5,7 +5,7 @@ import {
   Dialog,
   useToast,
   type BottomSheetRef,
-} from 'heroui-native';
+} from 'evraui-native';
 import { useRef, useState } from 'react';
 import { View } from 'react-native';
 

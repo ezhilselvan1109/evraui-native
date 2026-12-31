@@ -1,7 +1,7 @@
 /**
  * The package must stay importable when `Platform.constants` is missing,
  * as on react-native-web
- * (https://github.com/heroui-inc/heroui-native/issues/552).
+ * (https://github.com/ezhilselvan1109/evraui-native/issues/552).
  */
 type ConstantsModule =
   typeof import('../components/scroll-shadow/scroll-shadow.constants');

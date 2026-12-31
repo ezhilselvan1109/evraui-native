@@ -7,7 +7,7 @@ import {
   Separator,
   useThemeColor,
   type PopoverTriggerRef,
-} from 'heroui-native';
+} from 'evraui-native';
 import {
   useCallback,
   useEffect,

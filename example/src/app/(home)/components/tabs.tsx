@@ -12,7 +12,7 @@ import {
   RadioGroup,
   Tabs,
   TextField,
-} from 'heroui-native';
+} from 'evraui-native';
 import { useState } from 'react';
 import { StyleSheet, View } from 'react-native';
 import Animated, {
@@ -69,7 +69,7 @@ const TabsContent = ({ variant }: TabsContentProps) => {
   const { t } = useLingui();
   const [activeTab, setActiveTab] = useState('general');
 
-  const [homepage] = useState('heroui.com');
+  const [homepage] = useState('evraui.com');
   const [showSidebar, setShowSidebar] = useState(true);
   const [showStatusBar, setShowStatusBar] = useState(false);
 

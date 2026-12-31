@@ -7,7 +7,7 @@ import {
   Select,
   Separator,
   TextField,
-} from 'heroui-native';
+} from 'evraui-native';
 import React, { useState } from 'react';
 import { Pressable, useWindowDimensions, View } from 'react-native';
 import { useReanimatedKeyboardAnimation } from 'react-native-keyboard-controller';
@@ -180,7 +180,7 @@ const WithSuffixOnlyContent = () => {
           </InputGroup>
 
           <InputGroup>
-            <InputGroup.Input placeholder="heroui.com" autoCapitalize="none" />
+            <InputGroup.Input placeholder="evraui.com" autoCapitalize="none" />
             <InputGroup.Suffix isDecorative>
               <GlobeIcon size={16} colorClassName="accent-field-placeholder" />
             </InputGroup.Suffix>

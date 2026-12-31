@@ -2,22 +2,22 @@
  * Display names for the Select components
  */
 export const DISPLAY_NAME = {
-  ROOT: 'HeroUINative.Select.Root',
-  TRIGGER: 'HeroUINative.Select.Trigger',
-  TRIGGER_BACKGROUND: 'HeroUINative.Select.TriggerBackground',
-  VALUE: 'HeroUINative.Select.Value',
-  PORTAL: 'HeroUINative.Select.Portal',
-  OVERLAY: 'HeroUINative.Select.Overlay',
-  CONTENT: 'HeroUINative.Select.Content',
-  CONTENT_BACKGROUND: 'HeroUINative.Select.ContentBackground',
-  ITEM: 'HeroUINative.Select.Item',
-  ITEM_LABEL: 'HeroUINative.Select.ItemLabel',
-  ITEM_DESCRIPTION: 'HeroUINative.Select.ItemDescription',
-  ITEM_INDICATOR: 'HeroUINative.Select.ItemIndicator',
-  LIST_LABEL: 'HeroUINative.Select.ListLabel',
-  CLOSE: 'HeroUINative.Select.Close',
-  TRIGGER_INDICATOR: 'HeroUINative.Select.TriggerIndicator',
-  CHEVRON_DOWN_ICON: 'HeroUINative.Select.ChevronDownIcon',
+  ROOT: 'EvraUINative.Select.Root',
+  TRIGGER: 'EvraUINative.Select.Trigger',
+  TRIGGER_BACKGROUND: 'EvraUINative.Select.TriggerBackground',
+  VALUE: 'EvraUINative.Select.Value',
+  PORTAL: 'EvraUINative.Select.Portal',
+  OVERLAY: 'EvraUINative.Select.Overlay',
+  CONTENT: 'EvraUINative.Select.Content',
+  CONTENT_BACKGROUND: 'EvraUINative.Select.ContentBackground',
+  ITEM: 'EvraUINative.Select.Item',
+  ITEM_LABEL: 'EvraUINative.Select.ItemLabel',
+  ITEM_DESCRIPTION: 'EvraUINative.Select.ItemDescription',
+  ITEM_INDICATOR: 'EvraUINative.Select.ItemIndicator',
+  LIST_LABEL: 'EvraUINative.Select.ListLabel',
+  CLOSE: 'EvraUINative.Select.Close',
+  TRIGGER_INDICATOR: 'EvraUINative.Select.TriggerIndicator',
+  CHEVRON_DOWN_ICON: 'EvraUINative.Select.ChevronDownIcon',
 } as const;
 
 /**

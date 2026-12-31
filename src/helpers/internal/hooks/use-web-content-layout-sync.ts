@@ -36,7 +36,7 @@ interface UseWebContentLayoutSyncArgs {
  * nothing and returns the forwarded `ref` unchanged.
  *
  * @returns The ref to attach to the content element
- * @see https://github.com/heroui-inc/heroui-native/issues/532
+ * @see https://github.com/ezhilselvan1109/evraui-native/issues/532
  */
 export function useWebContentLayoutSync({
   ref,

@@ -2,13 +2,13 @@
  * Display names for Dialog components
  */
 export const DISPLAY_NAME = {
-  ROOT: 'HeroUINative.Dialog.Root',
-  TRIGGER: 'HeroUINative.Dialog.Trigger',
-  PORTAL: 'HeroUINative.Dialog.Portal',
-  OVERLAY: 'HeroUINative.Dialog.Overlay',
-  CONTENT: 'HeroUINative.Dialog.Content',
-  CONTENT_BACKGROUND: 'HeroUINative.Dialog.ContentBackground',
-  CLOSE: 'HeroUINative.Dialog.Close',
-  TITLE: 'HeroUINative.Dialog.Title',
-  DESCRIPTION: 'HeroUINative.Dialog.Description',
+  ROOT: 'EvraUINative.Dialog.Root',
+  TRIGGER: 'EvraUINative.Dialog.Trigger',
+  PORTAL: 'EvraUINative.Dialog.Portal',
+  OVERLAY: 'EvraUINative.Dialog.Overlay',
+  CONTENT: 'EvraUINative.Dialog.Content',
+  CONTENT_BACKGROUND: 'EvraUINative.Dialog.ContentBackground',
+  CLOSE: 'EvraUINative.Dialog.Close',
+  TITLE: 'EvraUINative.Dialog.Title',
+  DESCRIPTION: 'EvraUINative.Dialog.Description',
 };

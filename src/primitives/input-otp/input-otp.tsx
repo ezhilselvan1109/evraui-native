@@ -332,7 +332,7 @@ const Root = forwardRef<RootRef, RootProps>(
   }
 );
 
-Root.displayName = 'HeroUINative.Primitive.InputOTP.Root';
+Root.displayName = 'EvraUINative.Primitive.InputOTP.Root';
 
 // --------------------------------------------------
 
@@ -356,7 +356,7 @@ const Group = forwardRef<GroupRef, GroupProps>(
   }
 );
 
-Group.displayName = 'HeroUINative.Primitive.InputOTP.Group';
+Group.displayName = 'EvraUINative.Primitive.InputOTP.Group';
 
 // --------------------------------------------------
 
@@ -401,7 +401,7 @@ const Slot = forwardRef<SlotRef, SlotProps>(
   }
 );
 
-Slot.displayName = 'HeroUINative.Primitive.InputOTP.Slot';
+Slot.displayName = 'EvraUINative.Primitive.InputOTP.Slot';
 
 // --------------------------------------------------
 
@@ -425,7 +425,7 @@ const Separator = forwardRef<SeparatorRef, SeparatorProps>(
   }
 );
 
-Separator.displayName = 'HeroUINative.Primitive.InputOTP.Separator';
+Separator.displayName = 'EvraUINative.Primitive.InputOTP.Separator';
 
 // --------------------------------------------------
 

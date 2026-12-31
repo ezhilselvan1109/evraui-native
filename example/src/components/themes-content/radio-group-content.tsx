@@ -6,7 +6,7 @@ import {
   RadioGroup,
   Separator,
   Surface,
-} from 'heroui-native';
+} from 'evraui-native';
 import React from 'react';
 import { View } from 'react-native';
 

@@ -326,7 +326,7 @@ ScrollShadowRoot.displayName = SCROLL_SHADOW_DISPLAY_NAME.ROOT;
  * so no gradient library is required. Passing the deprecated
  * `LinearGradientComponent` prop still renders that component instead.
  *
- * @see Full documentation: https://heroui.com/docs/native/components/scroll-shadow
+ * @see Full documentation: https://evraui.com/docs/native/components/scroll-shadow
  */
 
 export default ScrollShadowRoot;
